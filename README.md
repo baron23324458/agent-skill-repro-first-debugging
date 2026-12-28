@@ -4,7 +4,7 @@
 
 ### An AI agent skill for fixing bugs you have actually seen — and proving the fix.
 
-[![Agent Skill](https://img.shields.io/badge/agent_skill-002-blueviolet?style=for-the-badge)](skills/002-repro-first-debugging/SKILL.md)
+[![Agent Skill](https://img.shields.io/badge/agent_skill-repro_first_debugging-blueviolet?style=for-the-badge)](skills/repro-first-debugging/SKILL.md)
 [![Category](https://img.shields.io/badge/category-coding-success?style=for-the-badge)](#what-this-skill-does)
 [![Series](https://img.shields.io/badge/series-1_repo_1_skill-orange?style=for-the-badge)](#the-daily-series)
 [![Last Commit](https://img.shields.io/github/last-commit/baron23324458/agent-skill-repro-first-debugging?style=for-the-badge&color=orange)](https://github.com/baron23324458/agent-skill-repro-first-debugging/commits/main)
@@ -32,7 +32,7 @@ Use it for crashes, failing tests, red CI, wrong output, and the dreaded
 
 ## 🚀 How to Use
 
-1. Open [`skills/002-repro-first-debugging/SKILL.md`](skills/002-repro-first-debugging/SKILL.md).
+1. Open [`skills/repro-first-debugging/SKILL.md`](skills/repro-first-debugging/SKILL.md).
 2. Drop that folder into your agent's skills directory, **or** paste the
    `SKILL.md` contents into your agent's instructions/context.
 3. Report a bug — triggers include *"this is broken"*, *"it crashes when…"*,
@@ -49,11 +49,11 @@ Use it for crashes, failing tests, red CI, wrong output, and the dreaded
 7. **Report with evidence** — before, cause, change, after.
 
 Full instructions, guardrails, examples, and the quality checklist live in
-[`SKILL.md`](skills/002-repro-first-debugging/SKILL.md).
+[`SKILL.md`](skills/repro-first-debugging/SKILL.md).
 
 ## 🗓️ The Daily Series
 
-This repository is **day 2** of a daily series by
+This repository is part of a daily series by
 [@baron23324458](https://github.com/baron23324458):
 
 > **One new repository + one new agent skill, every day. No duplicates.**
@@ -61,12 +61,12 @@ This repository is **day 2** of a daily series by
 Each skill gets its own repository so it can be starred, forked, and used
 independently. The series registry lives in
 [`catalog.json`](https://github.com/baron23324458/agent-skills-daily/blob/main/catalog.json)
-in the day-1 repository, so no skill is ever repeated.
+in the agent-skills-daily repository, so no skill is ever repeated.
 
-| Day | Date | Skill | Repository |
-|-----|------|-------|------------|
-| 001 | 2026-12-22 | Evidence-First Research | [agent-skills-daily](https://github.com/baron23324458/agent-skills-daily) |
-| 002 | 2026-12-23 | Repro-First Debugging | This repo |
+| Date | Skill | Repository |
+|------|-------|------------|
+| 2026-12-22 | Evidence-First Research | [agent-skills-daily](https://github.com/baron23324458/agent-skills-daily) |
+| 2026-12-23 | Repro-First Debugging | This repo |
 
 ## 🤝 Contributing
 
